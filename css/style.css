@@ -1,0 +1,149 @@
+
+.grid-container > a
+{
+	text-decoration: none;
+}
+.grid-container > a > div > .grid-icon
+{
+	height: 75%;
+	display: block;
+	width: 100%;
+	background-color: #fff;
+}
+.grid-container > a > .grid-item
+{
+	border-radius: 5px;
+}
+.grid-container > a > div > .grid-name
+{
+	height: 25%;
+	display: inline-block;
+	width: 100%;
+	background-color: #fff;
+	border-top: 1px solid #bbb;
+	margin:0px;
+}
+.grid-container > a > div > .grid-name > .grid-name-para
+{
+	text-align: center;
+	overflow: hidden;
+	top:10%;
+	left:50%;
+	transform: translate(-50%,-50%);
+	position: relative;
+	color:#000000;
+}
+@media(min-width: 1200px)/*This is for Desktop*/
+{
+	.grid-container
+	{
+		display: grid;
+		left: 50%;
+		transform: translateX(-50%);
+		background-color: #fff;
+		padding: 10px;
+		position: relative;
+		width: 100%;
+		grid-gap: 1em;
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+		grid-template-rows: auto;
+	}
+	.grid-container > a > .grid-item
+	{
+		height: 250px;
+		box-shadow: 0px 3px 3px 3px #bbb;
+	}
+	.grid-container > a > div > .grid-name > .grid-name-para
+	{
+		font-weight: bold;
+		font-family:'Times New Roman';
+	}
+}
+@media(min-width: 991px) and (max-width: 1199px)/*This is for Desktop*/
+{
+	.grid-container
+	{
+		display: grid;
+		left: 50%;
+		transform: translateX(-50%);
+		padding: 10px;
+		position: relative;
+		background-color: #fff;
+		width: 100%;
+		grid-gap: 1em;
+		grid-template-columns: 1fr 1fr 1fr 1fr;
+		grid-template-rows: auto;
+	}
+	.grid-container > a > .grid-item
+	{
+		box-shadow: 0px 3px 3px 3px #bbb;
+		height: 250px;
+	}
+
+}
+@media(min-width: 768px) and (max-width: 991px)/*This is for Tablet*/
+{
+	.grid-container
+	{
+		display: grid;
+		left: 50%;
+		transform: translateX(-50%);
+		padding: 10px;
+		position: relative;
+		background-color: #fff;
+		width: 100%;
+		grid-gap: 1em;
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-rows: auto;
+	}
+	.grid-container > a > .grid-item
+	{
+		box-shadow: 0px 3px 3px 3px #bbb;
+		height: 200px;
+	}
+
+}
+@media(min-width: 401px) and (max-width: 767px)/*This is for Mobile*/
+{
+	.grid-container
+	{
+		display: grid;
+		left: 50%;
+		transform: translateX(-50%);
+		padding: 10px;
+		position: relative;
+		background-color: #fff;
+		width: 100%;
+		grid-gap: 1em;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: auto;
+	}
+	.grid-container > a > .grid-item
+	{
+		box-shadow: 0px 3px 3px 3px #bbb;
+		height: 150px;
+	}
+
+}
+@media(max-width: 400px)/*This is for Mobile*/
+{
+	.grid-container
+	{
+		display: grid;
+		left: 50%;
+		transform: translateX(-50%);
+		padding: 10px;
+		position: relative;
+		background-color: #fff;
+		width: 100%;
+		grid-gap: 1em;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: auto;
+	}
+	.grid-container > a > .grid-item
+	{
+		box-shadow: 0px 3px 3px 3px #bbb;
+		height: 150px;
+	}
+
+}

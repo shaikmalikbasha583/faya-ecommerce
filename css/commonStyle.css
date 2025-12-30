@@ -1,0 +1,72 @@
+body
+{
+	background-color: #ddd;
+	font-family:'Times New Roman';
+}
+a{
+cursor: pointer;
+}
+.topFixedDivision,#topFixedDivision
+{
+	background-color: #fff;
+	width: 100vw;
+	height: 50px;
+	padding: 0px;
+	margin:0px;
+	top: 0px;
+	display: block;
+	position: fixed;
+	border-bottom: 2px solid #0A08B2;
+	box-shadow: 0px 0px 1px 2px #bbb;
+	z-index: 500;
+	overflow:hidden;
+}
+.bottomFixedDivision,#bottomFixedDivision
+{
+	bottom: 0px;
+	height: 35px;
+	width: 100%;
+	padding: 3px;
+	margin:0px;
+	display: block;
+	position: fixed;
+	overflow:hidden;
+	z-index: 500;
+}
+.bottomFixedDivision > .container{
+	border-top:1px solid #ccc;
+	text-align: center;
+}
+.topFixedDivision > .HamburgerIcon
+{
+	left: 20px;
+	top: 50%;
+	transform: translateY(-50%);
+	position: absolute;
+	clear: right;
+}
+#menu-icon-color
+{
+	color: blue;
+}
+.topFixedDivision > .OtherOptions
+{
+	right: 20px;
+	position: absolute;
+	width: auto;
+	height: 100%;
+	top: 50%;
+	transform: translateY(-50%);
+}
+.OtherOptions > ul
+{
+	list-style: none;
+}
+.OtherOptions > ul > li
+{
+	float: right;
+	margin-right:5px;
+	width: 30px;
+	display: block;
+	text-align:  center;
+}
